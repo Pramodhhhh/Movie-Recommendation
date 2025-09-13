@@ -1,0 +1,137 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.signin-page {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+}
+
+/* Full background image layer */
+.signin-bg-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-image: url("https://drop.ndtv.com/albums/ENTERTAINMENT/kamalbestfilms/nayagan.jpg");
+  background-size: cover;
+  background-position: center;
+  filter: brightness(0.8);
+  z-index: 0;
+}
+
+/* Right side container */
+.signin-container {
+  position: relative;
+  z-index: 1;
+  margin-left: auto;
+  height: 100%;
+  max-width: 500px;
+  width: 100%;
+  background: rgba(30, 30, 30, 0.7);
+  backdrop-filter: blur(12px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+/* Sign-in form styling */
+.signin-form {
+  background: transparent;
+  padding: 40px 30px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 400px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+}
+
+.signin-form h2 {
+  text-align: center;
+  margin-bottom: 24px;
+  font-size: 28px;
+  color: #ffffff;
+}
+
+.signin-form input {
+  background-color: #2b2b2b;
+  border: none;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 16px;
+}
+
+.signin-form input:focus {
+  outline: none;
+  border: 1px solid #ff4d4f;
+}
+
+button {
+  margin-top: 16px;
+  padding: 12px;
+  background: linear-gradient(90deg, #ff416c, #ff4b2b);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #ff4b2b, #ff416c);
+}
+
+.forgot-link {
+  font-size: 14px;
+  color: #1e90ff;
+  text-align: right;
+  margin-top: 6px;
+  text-decoration: none;
+}
+
+.forgot-link:hover {
+  text-decoration: underline;
+}
+
+.signup-redirect {
+  margin-top: 16px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.signup-link {
+  color: #1e90ff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.signup-link:hover {
+  text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .signin-page {
+    flex-direction: column;
+  }
+
+  .signin-container {
+    max-width: 100%;
+    padding: 1rem;
+  }
+
+  .signin-form {
+    max-width: 100%;
+  }
+}
